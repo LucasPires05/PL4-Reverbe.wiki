@@ -25,7 +25,7 @@ O Reverbe atende a uma demanda crescente por ferramentas afetivas e acessíveis 
 
 **## 3. Requisitos**
 
-### 3.1 Requisitos Funcionais
+## 3.1 Requisitos Funcionais
 - O sistema deve permitir o cadastro de usuários.
 - O sistema deve permitir que o usuário faça login com e-mail e senha.
 - O sistema deve permitir o envio de arquivos de áudio pelo usuário.
@@ -34,7 +34,7 @@ O Reverbe atende a uma demanda crescente por ferramentas afetivas e acessíveis 
 - O sistema deve permitir que o usuário edite ou exclua seus próprios áudios.
 - O sistema deve permitir o compartilhamento de áudios por meio de um link público (opcional).
 
-### 3.2 Requisitos Não Funcionais
+## 3.2 Requisitos Não Funcionais
 - O sistema deve armazenar os arquivos de áudio em um diretório seguro no servidor.
 - O sistema deve garantir tempo de resposta inferior a 2 segundos para as principais ações (login, upload, listagem).
 - O sistema deve ser acessível em dispositivos móveis e desktops (design responsivo).
